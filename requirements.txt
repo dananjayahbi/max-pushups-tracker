@@ -1,0 +1,5 @@
+# GUI and visualization
+matplotlib>=3.5.0
+
+# For building executable:
+pyinstaller>=5.0.0
